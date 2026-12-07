@@ -43,6 +43,8 @@ re-run on the shipped `results/`. Re-running the training itself is not possible
 imports the Regora harness (`regora` Python module) and E6 needs `regora-cli`, both in a private repository. `PREREGISTRATION.md`
 lists each plan's commit hash and time from the private history.
 
+Plain-language summary of the results: [One Training Run Is Not Evidence](https://rithul.dev/blog/is-the-change-real-seed-variance).
+
 Part of [regora-ai/regora](https://github.com/regora-ai/regora).
 
 ## License
